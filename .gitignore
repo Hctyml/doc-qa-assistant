@@ -1,0 +1,19 @@
+# API Keys
+.env
+
+# Chroma vector database
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Indexing cache
+indexing/cache/
+
+# Eval reports
+eval_report.json
+
+# OS
+.DS_Store
+Thumbs.db
